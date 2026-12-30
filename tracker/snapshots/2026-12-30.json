@@ -1,0 +1,2225 @@
+{
+ "date": "2026-12-30",
+ "fetched": "2026-12-30T01:56:23+01:00",
+ "trending": {
+  "daily": [
+   {
+    "repo": "0x0funky/agent-sprite-forge",
+    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "lang": "Python",
+    "total": 13030,
+    "gained": 2086
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "total": 30406,
+    "gained": 2508
+   },
+   {
+    "repo": "Thysrael/Horizon",
+    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "total": 23789,
+    "gained": 1197
+   },
+   {
+    "repo": "thisnick/agent-wechat",
+    "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "lang": "Rust",
+    "total": 5136,
+    "gained": 1877
+   },
+   {
+    "repo": "shinyobjectz/raea",
+    "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "lang": "TypeScript",
+    "total": 7795,
+    "gained": 295
+   },
+   {
+    "repo": "infiniflow/ragflow",
+    "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "lang": "Go",
+    "total": 96673,
+    "gained": 280
+   },
+   {
+    "repo": "Panniantong/Agent-Reach",
+    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "lang": "Python",
+    "total": 130263,
+    "gained": 1676
+   },
+   {
+    "repo": "mattpocock/skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "total": 360807,
+    "gained": 1134
+   },
+   {
+    "repo": "pbakaus/impeccable",
+    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "lang": "Rust",
+    "total": 133021,
+    "gained": 561
+   },
+   {
+    "repo": "HeyPuter/everything",
+    "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "lang": "JavaScript",
+    "total": 17511,
+    "gained": 692
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "total": 277515,
+    "gained": 390
+   }
+  ],
+  "weekly": [
+   {
+    "repo": "Thysrael/Horizon",
+    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "total": 23789,
+    "gained": 7285
+   },
+   {
+    "repo": "NVIDIA/NOCA",
+    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "lang": "Python",
+    "total": 14513,
+    "gained": 7007
+   },
+   {
+    "repo": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "total": 15407,
+    "gained": 8120
+   },
+   {
+    "repo": "0x0funky/agent-sprite-forge",
+    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "lang": "Python",
+    "total": 13030,
+    "gained": 5225
+   },
+   {
+    "repo": "hacksider/Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "lang": "Python",
+    "total": 103238,
+    "gained": 2906
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "total": 15782,
+    "gained": 5743
+   },
+   {
+    "repo": "google/GNM",
+    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "lang": "Python",
+    "total": 11390,
+    "gained": 3589
+   },
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "lang": "Python",
+    "total": 175795,
+    "gained": 8920
+   },
+   {
+    "repo": "mlflow/mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "total": 30858,
+    "gained": 1505
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "total": 15348,
+    "gained": 2379
+   },
+   {
+    "repo": "Panniantong/Agent-Reach",
+    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "lang": "Python",
+    "total": 130263,
+    "gained": 6938
+   },
+   {
+    "repo": "Gamer92000/echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "total": 4558,
+    "gained": 1641
+   },
+   {
+    "repo": "sergebulaev/linkedin-skills",
+    "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "lang": "Python",
+    "total": 9408,
+    "gained": 2594
+   },
+   {
+    "repo": "HKUDS/Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "total": 44858,
+    "gained": 2686
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "total": 30406,
+    "gained": 7201
+   },
+   {
+    "repo": "anthropics/sandbox-runtime",
+    "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "lang": "TypeScript",
+    "total": 8745,
+    "gained": 1075
+   },
+   {
+    "repo": "google/or-tools",
+    "desc": "Google's Operations Research tools:",
+    "lang": "C++",
+    "total": 16895,
+    "gained": 2132
+   },
+   {
+    "repo": "opendatalab/MinerU",
+    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "lang": "Python",
+    "total": 89041,
+    "gained": 3455
+   }
+  ],
+  "monthly": [
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "total": 30406,
+    "gained": 22629
+   },
+   {
+    "repo": "google-gemini/demolab",
+    "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "lang": "JavaScript",
+    "total": 11895,
+    "gained": 9343
+   },
+   {
+    "repo": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "total": 11016,
+    "gained": 8607
+   },
+   {
+    "repo": "BaaRai/ARTEX",
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "lang": "Go",
+    "total": 58250,
+    "gained": 32580
+   },
+   {
+    "repo": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "total": 223014,
+    "gained": 78849
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "total": 27902,
+    "gained": 8715
+   },
+   {
+    "repo": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "total": 13557,
+    "gained": 5229
+   },
+   {
+    "repo": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": null,
+    "total": 148789,
+    "gained": 19330
+   },
+   {
+    "repo": "google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "total": 8666,
+    "gained": 3807
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "total": 45213,
+    "gained": 10840
+   },
+   {
+    "repo": "p-e-w/heretic",
+    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "lang": "Python",
+    "total": 50382,
+    "gained": 6697
+   },
+   {
+    "repo": "ccch1mneyyy/dsh-Go",
+    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "lang": "Dart",
+    "total": 84753,
+    "gained": 52290
+   },
+   {
+    "repo": "MengTo/Skills",
+    "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "lang": "HTML",
+    "total": 14619,
+    "gained": 6050
+   },
+   {
+    "repo": "Thysrael/Horizon",
+    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "total": 23789,
+    "gained": 8209
+   },
+   {
+    "repo": "thesysdev/openui",
+    "desc": "The Open Standard for Generative UI",
+    "lang": "TypeScript",
+    "total": 28460,
+    "gained": 12884
+   },
+   {
+    "repo": "wondelai/skills",
+    "desc": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "lang": "Shell",
+    "total": 4654,
+    "gained": 1782
+   },
+   {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "total": 76928,
+    "gained": 7580
+   },
+   {
+    "repo": "EL4CTEO/blender-skills",
+    "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+    "lang": "Python",
+    "total": 8287,
+    "gained": 5077
+   },
+   {
+    "repo": "Wan-Video/Wan2.2",
+    "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "lang": "Python",
+    "total": 21466,
+    "gained": 2449
+   },
+   {
+    "repo": "cursor/plugins",
+    "desc": "Cursor plugin specification and official plugins",
+    "lang": "TypeScript",
+    "total": 30412,
+    "gained": 9082
+   },
+   {
+    "repo": "unslothai/unsloth",
+    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "total": 85767,
+    "gained": 5468
+   },
+   {
+    "repo": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "total": 88752,
+    "gained": 11848
+   },
+   {
+    "repo": "0x0funky/agent-sprite-forge",
+    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "lang": "Python",
+    "total": 13030,
+    "gained": 6077
+   }
+  ]
+ },
+ "stars": {
+  "morluto/rea": {
+   "stars": 515651,
+   "created": "2026-04-14",
+   "lang": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "blood",
+    "claude-code",
+    "cli",
+    "cpp",
+    "dsh-plugin"
+   ],
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+  },
+  "openclaw/openclaw": {
+   "stars": 397051,
+   "created": "2025-11-24",
+   "lang": "TypeScript",
+   "topics": [
+    "ai",
+    "assistant",
+    "crustacean",
+    "molty",
+    "openclaw",
+    "own-your-data",
+    "personal"
+   ],
+   "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+  },
+  "mattpocock/skills": {
+   "stars": 360807,
+   "created": "2026-02-03",
+   "lang": "Shell",
+   "topics": [],
+   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  "obra/superpowers": {
+   "stars": 345596,
+   "created": "2025-10-09",
+   "lang": "Shell",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "desc": "An agentic skills framework & software development methodology that works."
+  },
+  "affaan-m/ECC": {
+   "stars": 331746,
+   "created": "2026-01-18",
+   "lang": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+   ],
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+  },
+  "deepseek-ai/deepseek-harness": {
+   "stars": 302366,
+   "created": "2026-08-13",
+   "lang": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "cordis",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "desc": "DeepSeek Harness: Everything is a Plugin."
+  },
+  "NousResearch/hermes-agent": {
+   "stars": 277515,
+   "created": "2025-07-22",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex"
+   ],
+   "desc": "The agent that grows with you"
+  },
+  "multica-ai/andrej-karpathy-skills": {
+   "stars": 243936,
+   "created": "2026-01-27",
+   "lang": null,
+   "topics": [],
+   "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
+  },
+  "stablyai/orca": {
+   "stars": 223014,
+   "created": "2026-03-17",
+   "lang": "TypeScript",
+   "topics": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty"
+   ],
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+  },
+  "DietrichGebert/ponytail": {
+   "stars": 221910,
+   "created": "2026-06-12",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm"
+   ],
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+  },
+  "anthropics/skills": {
+   "stars": 213518,
+   "created": "2025-09-22",
+   "lang": "Python",
+   "topics": [
+    "agent-skills"
+   ],
+   "desc": "Public repository for Agent Skills"
+  },
+  "ultraworkers/claw-code": {
+   "stars": 194018,
+   "created": "2026-03-31",
+   "lang": "Rust",
+   "topics": [],
+   "desc": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention."
+  },
+  "msitarzewski/agency-agents": {
+   "stars": 178962,
+   "created": "2025-10-13",
+   "lang": "Shell",
+   "topics": [],
+   "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, a"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "stars": 175795,
+   "created": "2025-11-30",
+   "lang": "Python",
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai"
+   ],
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+  },
+  "Graphify-Labs/graphify": {
+   "stars": 166508,
+   "created": "2026-04-03",
+   "lang": "Python",
+   "topics": [
+    "ai-agents",
+    "antigravity",
+    "ast",
+    "claude-code",
+    "code-analysis",
+    "code-search",
+    "codex",
+    "cursor"
+   ],
+   "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e"
+  },
+  "farion1231/cc-switch": {
+   "stars": 165022,
+   "created": "2025-08-04",
+   "lang": "Rust",
+   "topics": [
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "desktop-app",
+    "grok",
+    "grokbuild",
+    "hermes"
+   ],
+   "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+  },
+  "github/spec-kit": {
+   "stars": 157560,
+   "created": "2025-08-21",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "copilot",
+    "development",
+    "engineering",
+    "prd",
+    "spec",
+    "spec-driven"
+   ],
+   "desc": "💫 Toolkit to help you get started with SDD or any other process!"
+  },
+  "VoltAgent/awesome-design-md": {
+   "stars": 148789,
+   "created": "2026-03-31",
+   "lang": null,
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design"
+   ],
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+  },
+  "garrytan/gstack": {
+   "stars": 146411,
+   "created": "2026-03-11",
+   "lang": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+   ],
+   "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
+  },
+  "debpalash/VoiceStudio": {
+   "stars": 137810,
+   "created": "2026-04-09",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative",
+    "huggingface",
+    "local-first",
+    "mlx"
+   ],
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+  },
+  "Leonxlnx/taste-skill": {
+   "stars": 135031,
+   "created": "2026-02-19",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-system",
+    "frontend"
+   ],
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+  },
+  "pbakaus/impeccable": {
+   "stars": 133021,
+   "created": "2025-11-16",
+   "lang": "Rust",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+  },
+  "earendil-works/pi": {
+   "stars": 130516,
+   "created": "2025-08-09",
+   "lang": "TypeScript",
+   "topics": [],
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  },
+  "Panniantong/Agent-Reach": {
+   "stars": 130263,
+   "created": "2026-02-24",
+   "lang": "Python",
+   "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor"
+   ],
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+  },
+  "JuliusBrussee/caveman": {
+   "stars": 129451,
+   "created": "2026-04-04",
+   "lang": "Go",
+   "topics": [
+    "ai",
+    "anthropic",
+    "caveman",
+    "claude",
+    "claude-code",
+    "llm",
+    "meme",
+    "prompt-engineering"
+   ],
+   "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+  },
+  "addyosmani/agent-skills": {
+   "stars": 127435,
+   "created": "2026-02-15",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "skills"
+   ],
+   "desc": "Production-grade engineering skills for AI coding agents."
+  },
+  "paperclipai/paperclip": {
+   "stars": 125289,
+   "created": "2026-03-02",
+   "lang": "TypeScript",
+   "topics": [
+    "acpx",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-engineering",
+    "ai-governance",
+    "ai-tools"
+   ],
+   "desc": "The open-source app everyone uses to manage agents at work"
+  },
+  "thedotmack/claude-mem": {
+   "stars": 124562,
+   "created": "2025-08-31",
+   "lang": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "anthropic",
+    "artificial-intelligence",
+    "chromadb",
+    "claude",
+    "claude-agent-sdk"
+   ],
+   "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla"
+  },
+  "pingdotgg/t3code": {
+   "stars": 117136,
+   "created": "2026-02-08",
+   "lang": "TypeScript",
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "code",
+    "vibe-coding"
+   ],
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
+  },
+  "heygen-com/hyperframes": {
+   "stars": 116368,
+   "created": "2026-03-10",
+   "lang": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation",
+    "claude-code",
+    "ffmpeg"
+   ],
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+  },
+  "tt-a1i/archify": {
+   "stars": 115427,
+   "created": "2026-04-15",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "architecture-diagram",
+    "claude-code",
+    "claude-skills",
+    "code-analysis",
+    "codex",
+    "coding-agents"
+   ],
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso"
+  },
+  "nexu-io/open-design": {
+   "stars": 114026,
+   "created": "2026-04-28",
+   "lang": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "byok",
+    "claude-code-for-design",
+    "claude-design",
+    "codex-design",
+    "cursor-design",
+    "deepseek"
+   ],
+   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha"
+  },
+  "karpathy/autoresearch": {
+   "stars": 103330,
+   "created": "2026-03-06",
+   "lang": "Python",
+   "topics": [],
+   "desc": "AI agents running research on single-GPU nanochat training automatically"
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+   "stars": 103011,
+   "created": "2026-09-24",
+   "lang": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "ai-gateway",
+    "deepseek",
+    "deepseek-harness",
+    "desktop-app",
+    "dsh",
+    "dsh-plugin",
+    "extension-marketplace"
+   ],
+   "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并"
+  },
+  "KnowifyLab/Understand-Anything": {
+   "stars": 98258,
+   "created": "2026-03-15",
+   "lang": "TypeScript",
+   "topics": [
+    "antigravity-skills",
+    "business-knowledge",
+    "claude-code",
+    "claude-skills",
+    "codebase-analysis",
+    "codex",
+    "codex-skills",
+    "developer-tools-ai-agent"
+   ],
+   "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI,"
+  },
+  "cheaper-inference/OmniRoute": {
+   "stars": 97724,
+   "created": "2026-02-13",
+   "lang": "TypeScript",
+   "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex"
+   ],
+   "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a"
+  },
+  "odysseus-dev/odysseus": {
+   "stars": 96723,
+   "created": "2026-05-31",
+   "lang": "Python",
+   "topics": [],
+   "desc": "Self-hosted AI workspace. "
+  },
+  "koala73/worldmonitor": {
+   "stars": 96459,
+   "created": "2026-01-08",
+   "lang": "TypeScript",
+   "topics": [
+    "agent",
+    "ai",
+    "dashboard",
+    "gemini-cli-extension",
+    "geopolitics",
+    "mcp",
+    "mcp-server",
+    "monitoring"
+   ],
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+  },
+  "OpenMontageInc/OpenMontage": {
+   "stars": 91900,
+   "created": "2026-03-29",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "agentic-ai",
+    "ai",
+    "claude",
+    "copilot",
+    "cursor",
+    "elevenlabs",
+    "ffmpeg"
+   ],
+   "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing"
+  },
+  "rtk-ai/rtk": {
+   "stars": 91713,
+   "created": "2026-01-22",
+   "lang": "Rust",
+   "topics": [
+    "agentic-coding",
+    "ai-coding",
+    "anthropic",
+    "claude-code",
+    "cli",
+    "command-line-tool",
+    "cost-reduction",
+    "developer-tools"
+   ],
+   "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
+  },
+  "career-ops-hq/career-ops": {
+   "stars": 91592,
+   "created": "2026-04-04",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-job-search",
+    "ats",
+    "career-ops",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-plugin"
+   ],
+   "desc": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie"
+  },
+  "datawhalechina/hello-agents": {
+   "stars": 91385,
+   "created": "2025-09-07",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "llm",
+    "rag",
+    "tutorial"
+   ],
+   "desc": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程"
+  },
+  "cloudflare/security-audit-skill": {
+   "stars": 91149,
+   "created": "2026-06-18",
+   "lang": "JavaScript",
+   "topics": [],
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+  },
+  "666ghj/MiroFish": {
+   "stars": 89023,
+   "created": "2025-11-26",
+   "lang": "Python",
+   "topics": [
+    "agent-memory",
+    "financial-forecasting",
+    "future-prediction",
+    "knowledge-graph",
+    "llms",
+    "multi-agent-simulation",
+    "public-opinion-analysis",
+    "python3"
+   ],
+   "desc": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物"
+  },
+  "mvanhorn/last30days-skill": {
+   "stars": 88752,
+   "created": "2026-01-23",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "artificial-intelligence",
+    "automation",
+    "claude-code-plugin",
+    "claude-code-skills",
+    "claude-skills",
+    "codex"
+   ],
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+  },
+  "hugohe3/ppt-master": {
+   "stars": 87663,
+   "created": "2025-12-10",
+   "lang": "Python",
+   "topics": [
+    "ai-agent",
+    "aippt",
+    "office",
+    "powerpoint",
+    "powerpoint-generation",
+    "ppt",
+    "pptx",
+    "presentation"
+   ],
+   "desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support"
+  },
+  "storytold/photocraft": {
+   "stars": 86758,
+   "created": "2026-09-30",
+   "lang": "Rust",
+   "topics": [
+    "art",
+    "image-editing",
+    "image-editing-software",
+    "image-editor",
+    "images",
+    "photo-editing",
+    "rust"
+   ],
+   "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust"
+  },
+  "blader/humanizer": {
+   "stars": 85744,
+   "created": "2026-01-18",
+   "lang": null,
+   "topics": [
+    "agent-skills",
+    "ai-humanizer",
+    "ai-writing",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "desc": "Agent skill that removes signs of AI-generated writing from text"
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "stars": 84753,
+   "created": "2026-10-25",
+   "lang": "Dart",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+  },
+  "cathrynlavery/diagram-design": {
+   "stars": 84720,
+   "created": "2026-04-16",
+   "lang": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio",
+    "mermaid",
+    "svg"
+   ],
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+   "stars": 84650,
+   "created": "2026-03-18",
+   "lang": "Python",
+   "topics": [
+    "agent-swarm",
+    "agents",
+    "ai",
+    "ai-agents",
+    "ai-engineering",
+    "computer-vision",
+    "course",
+    "deep-learning"
+   ],
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others."
+  },
+  "usestrix/strix": {
+   "stars": 83265,
+   "created": "2025-08-05",
+   "lang": "Python",
+   "topics": [
+    "agents",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-pentesting",
+    "ai-security",
+    "artificial-intelligence",
+    "bug-bounty",
+    "code-quality"
+   ],
+   "desc": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities."
+  },
+  "Alishahryar1/free-claude-code": {
+   "stars": 82778,
+   "created": "2026-01-28",
+   "lang": "Python",
+   "topics": [],
+   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser "
+  },
+  "headroomlabs-ai/headroom": {
+   "stars": 82760,
+   "created": "2026-01-07",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "anthropic",
+    "claude-code",
+    "compression",
+    "context-engineering",
+    "context-window",
+    "cursor"
+   ],
+   "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server."
+  },
+  "ComposioHQ/awesome-claude-skills": {
+   "stars": 82470,
+   "created": "2025-10-17",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "automation",
+    "claude",
+    "claude-code",
+    "codex",
+    "composio"
+   ],
+   "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows"
+  },
+  "colbymchenry/codegraph": {
+   "stars": 81439,
+   "created": "2026-01-18",
+   "lang": "TypeScript",
+   "topics": [],
+   "desc": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% loca"
+  },
+  "eternity4719/HowToLiveBetter": {
+   "stars": 80416,
+   "created": "2026-09-07",
+   "lang": "HTML",
+   "topics": [],
+   "desc": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。"
+  },
+  "tw93/Mole": {
+   "stars": 79425,
+   "created": "2025-09-23",
+   "lang": "Shell",
+   "topics": [
+    "analyzer",
+    "appcleaner",
+    "clean",
+    "cleaner",
+    "cleanmymac",
+    "command-line",
+    "daisydisk",
+    "deepseek-harness"
+   ],
+   "desc": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps."
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+   "stars": 78950,
+   "created": "2026-01-10",
+   "lang": "Python",
+   "topics": [
+    "a-stock",
+    "ai-agent",
+    "aigc",
+    "desktop-app",
+    "electron",
+    "equity-research",
+    "hk-stock",
+    "llm"
+   ],
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f"
+  },
+  "Fission-AI/OpenSpec": {
+   "stars": 78072,
+   "created": "2025-08-05",
+   "lang": "TypeScript",
+   "topics": [
+    "ai",
+    "context-engineering",
+    "engineering",
+    "planning",
+    "prd",
+    "sdd",
+    "sdlc",
+    "spec"
+   ],
+   "desc": "Spec-driven development (SDD) for AI coding assistants."
+  },
+  "ai-job-search-dev/ai-job-search": {
+   "stars": 77376,
+   "created": "2026-03-18",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "career",
+    "claude-code",
+    "cover-letter",
+    "cv",
+    "interview-preparation",
+    "job-application"
+   ],
+   "desc": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it."
+  },
+  "hindsightai/hindsight": {
+   "stars": 77102,
+   "created": "2025-10-30",
+   "lang": "Python",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai-memory",
+    "memory"
+   ],
+   "desc": "Hindsight: Agent Memory That Learns"
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "stars": 76928,
+   "created": "2025-10-31",
+   "lang": "HTML",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "best-practices"
+   ],
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
+  },
+  "HKUDS/CLI-Anything": {
+   "stars": 76418,
+   "created": "2026-03-08",
+   "lang": "Python",
+   "topics": [],
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+  },
+  "Nutlope/hallmark": {
+   "stars": 73660,
+   "created": "2026-04-27",
+   "lang": "CSS",
+   "topics": [],
+   "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+  },
+  "code-yeongyu/oh-my-openagent": {
+   "stars": 71673,
+   "created": "2025-12-03",
+   "lang": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-skills",
+    "codex",
+    "cursor"
+   ],
+   "desc": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+  },
+  "Niko1221/Strata": {
+   "stars": 71509,
+   "created": "2026-09-24",
+   "lang": "C++",
+   "topics": [],
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+  },
+  "bilawalsidhu/gods-eye-view": {
+   "stars": 70538,
+   "created": "2026-06-22",
+   "lang": "JavaScript",
+   "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis",
+    "osint",
+    "photogrammetry"
+   ],
+   "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai"
+  },
+  "tashfeenahmed/freellmapi": {
+   "stars": 70483,
+   "created": "2026-04-21",
+   "lang": "TypeScript",
+   "topics": [],
+   "desc": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted "
+  },
+  "HKUDS/DeepTutor": {
+   "stars": 69877,
+   "created": "2025-12-28",
+   "lang": "Python",
+   "topics": [
+    "ai-agents",
+    "ai-tutor",
+    "clawbot",
+    "cli-tool",
+    "deepresearch",
+    "interactive-learning",
+    "learning",
+    "multi-agent-systems"
+   ],
+   "desc": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info"
+  },
+  "coreyhaines31/marketingskills": {
+   "stars": 69442,
+   "created": "2026-01-15",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex"
+   ],
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+  },
+  "emilkowalski/skills": {
+   "stars": 69202,
+   "created": "2026-03-16",
+   "lang": "Markdown",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-engineering"
+   ],
+   "desc": "Skills for Designers and Engineers."
+  },
+  "ayghri/i-have-adhd": {
+   "stars": 68161,
+   "created": "2026-05-13",
+   "lang": "Python",
+   "topics": [
+    "adhd",
+    "claude-",
+    "claude-code-plugin",
+    "claude-skills",
+    "developer-tools",
+    "productivity"
+   ],
+   "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output."
+  },
+  "Gathin23/cleanyourtv": {
+   "stars": 67535,
+   "created": "2026-10-17",
+   "lang": "Python",
+   "topics": [
+    "adb",
+    "adblock",
+    "android-tv",
+    "android-tv-launcher",
+    "apple-tv",
+    "bloatware-removal",
+    "claude-code",
+    "debloat"
+   ],
+   "desc": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home."
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "stars": 64965,
+   "created": "2025-09-11",
+   "lang": "TypeScript",
+   "topics": [
+    "browser",
+    "chrome",
+    "chrome-devtools",
+    "debugging",
+    "devtools",
+    "mcp",
+    "mcp-server",
+    "puppeteer"
+   ],
+   "desc": "Chrome DevTools for coding agents"
+  },
+  "boykopovar/AnyPS5": {
+   "stars": 64120,
+   "created": "2026-08-03",
+   "lang": "C++",
+   "topics": [
+    "anyps5",
+    "dynamic-library",
+    "game-porting",
+    "ps5",
+    "ps5-tools",
+    "spir-v",
+    "vulkan"
+   ],
+   "desc": "Tool for automatic PS5 executables porting to Linux and Windows"
+  },
+  "jamiepine/voicebox": {
+   "stars": 64069,
+   "created": "2026-01-25",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "cuda",
+    "mlx",
+    "qwen3-tts",
+    "qwen3-tts-ui",
+    "voice-ai",
+    "voice-clone",
+    "whisper"
+   ],
+   "desc": "The open-source AI voice studio. Clone, dictate, create."
+  },
+  "gsd-build/get-shit-done": {
+   "stars": 63987,
+   "created": "2025-12-14",
+   "lang": "JavaScript",
+   "topics": [
+    "claude-code",
+    "context-engineering",
+    "meta-prompting",
+    "spec-driven-development"
+   ],
+   "desc": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES."
+  },
+  "bojieli/ai-agent-book": {
+   "stars": 62514,
+   "created": "2025-09-09",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "agent-memory",
+    "ai-agent",
+    "book",
+    "coding-agent",
+    "context-engineering",
+    "large-language-models",
+    "llm"
+   ],
+   "desc": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码"
+  },
+  "alibaba/open-code-review": {
+   "stars": 62340,
+   "created": "2026-05-18",
+   "lang": "Go",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,"
+  },
+  "multica-ai/multica": {
+   "stars": 62299,
+   "created": "2026-01-13",
+   "lang": "Go",
+   "topics": [],
+   "desc": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable."
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+   "stars": 62158,
+   "created": "2025-10-19",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-scientist",
+    "bioinformatics",
+    "chemoinformatics",
+    "claude",
+    "claude-skills",
+    "claudecode",
+    "clinical-research"
+   ],
+   "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog"
+  },
+  "Imbad0202/academic-research-skills": {
+   "stars": 62137,
+   "created": "2026-02-26",
+   "lang": "Python",
+   "topics": [
+    "academic-pipeline",
+    "academic-writing",
+    "ai-research",
+    "claude",
+    "claude-code",
+    "literature-review",
+    "peer-review",
+    "prompt-engineering"
+   ],
+   "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize"
+  },
+  "karpathy/nanochat": {
+   "stars": 61653,
+   "created": "2025-10-13",
+   "lang": "Python",
+   "topics": [],
+   "desc": "The best ChatGPT that $100 can buy."
+  },
+  "router-for-me/CLIProxyAPI": {
+   "stars": 61502,
+   "created": "2025-07-01",
+   "lang": "Go",
+   "topics": [
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "devin",
+    "gemini",
+    "muse",
+    "openai"
+   ],
+   "desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Serie"
+  },
+  "MemPalace/mempalace": {
+   "stars": 61191,
+   "created": "2026-04-05",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "chromadb",
+    "llm",
+    "mcp",
+    "memory",
+    "python"
+   ],
+   "desc": "The best-benchmarked open-source AI memory system. And it's free."
+  },
+  "obsidianmd/obsidian-skills": {
+   "stars": 60252,
+   "created": "2026-01-02",
+   "lang": "Shell",
+   "topics": [
+    "agents",
+    "agentskills",
+    "bases",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "cli"
+   ],
+   "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+  },
+  "Yuan1z0825/nature-skills": {
+   "stars": 58649,
+   "created": "2026-04-24",
+   "lang": "Python",
+   "topics": [
+    "codex-skills",
+    "nature",
+    "nature-skills"
+   ],
+   "desc": "符合nature论文学术表达和科研绘图的Skill"
+  },
+  "BaaRai/ARTEX": {
+   "stars": 58250,
+   "created": "2026-10-08",
+   "lang": "Go",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker",
+    "golang",
+    "linux"
+   ],
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+  },
+  "JustVugg/colibri": {
+   "stars": 57973,
+   "created": "2026-07-01",
+   "lang": "C",
+   "topics": [],
+   "desc": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
+  },
+  "microsoft/VibeVoice": {
+   "stars": 57972,
+   "created": "2025-08-25",
+   "lang": "Python",
+   "topics": [],
+   "desc": "Open-Source Frontier Voice AI"
+  },
+  "storytold/craft-anything": {
+   "stars": 57192,
+   "created": "2026-10-31",
+   "lang": "Rust",
+   "topics": [],
+   "desc": "Craft Anything: understand how any software works, and craft your own."
+  },
+  "vercel-labs/agent-browser": {
+   "stars": 57050,
+   "created": "2026-01-11",
+   "lang": "Rust",
+   "topics": [],
+   "desc": "Browser automation CLI for AI agents"
+  },
+  "herdrdev/herdr": {
+   "stars": 56856,
+   "created": "2026-03-27",
+   "lang": "Rust",
+   "topics": [
+    "agent",
+    "agent-orchestration",
+    "ai",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents"
+   ],
+   "desc": "the runtime your coding agents live on"
+  },
+  "sickn33/agentic-awesome-skills": {
+   "stars": 55918,
+   "created": "2026-01-14",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows",
+    "antigravity",
+    "antigravity-skills"
+   ],
+   "desc": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+  },
+  "KeygraphHQ/shannon": {
+   "stars": 55492,
+   "created": "2025-09-27",
+   "lang": "TypeScript",
+   "topics": [
+    "ai-penetration-testing",
+    "ai-security",
+    "api-security",
+    "appsec",
+    "ci-cd",
+    "cybersecurity",
+    "devsecops",
+    "ethical-hacking"
+   ],
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+  },
+  "VoltAgent/awesome-openclaw-skills": {
+   "stars": 54516,
+   "created": "2026-01-25",
+   "lang": null,
+   "topics": [
+    "agent-skills",
+    "awesome",
+    "awesome-list",
+    "awesome-lists",
+    "clawd",
+    "clawdbot",
+    "clawdbot-skill",
+    "clawdhub"
+   ],
+   "desc": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞"
+  },
+  "yetone/magpie": {
+   "stars": 53368,
+   "created": "2026-09-23",
+   "lang": "Go",
+   "topics": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "gemini-cli",
+    "github-copilot"
+   ],
+   "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over."
+  },
+  "chenglou/pretext": {
+   "stars": 51251,
+   "created": "2026-03-07",
+   "lang": "TypeScript",
+   "topics": [
+    "canvas",
+    "javascript",
+    "line-breaking",
+    "occlusion",
+    "text-layout",
+    "text-measurement",
+    "typescript",
+    "typography"
+   ],
+   "desc": "Fast, accurate & comprehensive text measurement & layout"
+  },
+  "HKUDS/nanobot": {
+   "stars": 51081,
+   "created": "2026-02-01",
+   "lang": "Python",
+   "topics": [
+    "agent-framework",
+    "ai-agent",
+    "ai-agents",
+    "chatbot",
+    "chatops",
+    "discord-bot",
+    "llm-agents",
+    "llms"
+   ],
+   "desc": "Your lightweight open-source personal agent."
+  },
+  "0x0funky/agent-sprite-forge": {
+   "stars": 13031,
+   "created": "2026-04-23",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art"
+   ],
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+  },
+  "BitterSecurity/Decepticon": {
+   "stars": 30406,
+   "created": "2025-06-06",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking"
+   ],
+   "desc": "Autonomous Hacking Agent for Red Team"
+  },
+  "EL4CTEO/blender-skills": {
+   "stars": 8287,
+   "created": "2026-10-14",
+   "lang": "Python",
+   "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "blender",
+    "blender-python",
+    "bpy",
+    "claude-code",
+    "claude-skills"
+   ],
+   "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+  },
+  "Gamer92000/echo-dot-assist": {
+   "stars": 4558,
+   "created": "2026-09-21",
+   "lang": "C",
+   "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin",
+    "voice-assistant"
+   ],
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome"
+  },
+  "HKUDS/Vibe-Trading": {
+   "stars": 44858,
+   "created": "2026-04-01",
+   "lang": "Python",
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "python"
+   ],
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\""
+  },
+  "HeyPuter/everything": {
+   "stars": 17511,
+   "created": "2026-10-13",
+   "lang": "JavaScript",
+   "topics": [
+    "adobe",
+    "cad",
+    "microsoft",
+    "office",
+    "photoshop",
+    "saas",
+    "spreadsheet"
+   ],
+   "desc": "We're rebuilding and open-sourcing the world’s software from scratch."
+  },
+  "Leonxlnx/cinetic": {
+   "stars": 15782,
+   "created": "2026-09-28",
+   "lang": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
+  },
+  "MengTo/Skills": {
+   "stars": 14619,
+   "created": "2026-02-03",
+   "lang": "HTML",
+   "topics": [],
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
+  },
+  "NVIDIA/NOCA": {
+   "stars": 14513,
+   "created": "2026-07-21",
+   "lang": "Python",
+   "topics": [],
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+  },
+  "Thysrael/Horizon": {
+   "stars": 23789,
+   "created": "2026-02-20",
+   "lang": "Python",
+   "topics": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python"
+   ],
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+  },
+  "Wan-Video/Wan2.2": {
+   "stars": 21466,
+   "created": "2025-07-28",
+   "lang": "Python",
+   "topics": [
+    "aigc",
+    "video-generation"
+   ],
+   "desc": "Wan: Open and Advanced Large-Scale Video Generative Models"
+  },
+  "anomalyco/opencode": {
+   "stars": 237647,
+   "created": "2025-04-30",
+   "lang": "Rust",
+   "topics": [],
+   "desc": "The open source coding agent."
+  },
+  "anthropics/claude-code": {
+   "stars": 160922,
+   "created": "2025-02-22",
+   "lang": "TypeScript",
+   "topics": [],
+   "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows "
+  },
+  "anthropics/sandbox-runtime": {
+   "stars": 8745,
+   "created": "2025-10-20",
+   "lang": "TypeScript",
+   "topics": [],
+   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
+  },
+  "cursor/plugins": {
+   "stars": 30412,
+   "created": "2026-01-23",
+   "lang": "TypeScript",
+   "topics": [],
+   "desc": "Cursor plugin specification and official plugins"
+  },
+  "fastrepl/anarlog": {
+   "stars": 15348,
+   "created": "2024-12-09",
+   "lang": "Rust",
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source"
+   ],
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+  },
+  "google-gemini/demolab": {
+   "stars": 11895,
+   "created": "2026-10-20",
+   "lang": "JavaScript",
+   "topics": [],
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+  },
+  "google-gemini/gemini-cli": {
+   "stars": 110392,
+   "created": "2025-04-17",
+   "lang": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "cli",
+    "gemini",
+    "gemini-api",
+    "mcp-client",
+    "mcp-server"
+   ],
+   "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal."
+  },
+  "google-gemini/gemini-skills": {
+   "stars": 8666,
+   "created": "2026-02-06",
+   "lang": "Python",
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions"
+  },
+  "google/GNM": {
+   "stars": 11390,
+   "created": "2026-03-23",
+   "lang": "Python",
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+  },
+  "google/or-tools": {
+   "stars": 16895,
+   "created": "2015-02-21",
+   "lang": "C++",
+   "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+   ],
+   "desc": "Google's Operations Research tools:"
+  },
+  "hacksider/Deep-Live-Cam": {
+   "stars": 103238,
+   "created": "2023-09-24",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "ai-deep-fake",
+    "ai-face",
+    "ai-webcam",
+    "artificial-intelligence",
+    "deep-fake",
+    "deepfake",
+    "deepfake-webcam"
+   ],
+   "desc": "real time face swap and one-click video deepfake with only a single image"
+  },
+  "infiniflow/ragflow": {
+   "stars": 96673,
+   "created": "2023-12-12",
+   "lang": "Go",
+   "topics": [
+    "agent-harness",
+    "agent-native-database",
+    "agentic-ai",
+    "agentic-retrieval",
+    "agentic-search",
+    "ai",
+    "ai-agents",
+    "context-engine"
+   ],
+   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+  },
+  "jesdga95/basalt": {
+   "stars": 11016,
+   "created": "2026-10-06",
+   "lang": "C++",
+   "topics": [
+    "blackwell",
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "nvidia"
+   ],
+   "desc": "Local inference engine optimized for NVIDIA Blackwell"
+  },
+  "kalil0321/reverse-api-engineer": {
+   "stars": 15407,
+   "created": "2025-12-23",
+   "lang": "Python",
+   "topics": [],
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+  },
+  "langbot-app/LangBot": {
+   "stars": 27902,
+   "created": "2022-12-07",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "coze",
+    "deepseek",
+    "dify",
+    "dingtalk",
+    "discord",
+    "feishu",
+    "kook"
+   ],
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int"
+  },
+  "mksglu/context-mode": {
+   "stars": 45213,
+   "created": "2026-02-23",
+   "lang": "JavaScript",
+   "topics": [
+    "antigravity",
+    "claude",
+    "claude-code",
+    "claude-code-hooks",
+    "claude-code-plugins",
+    "claude-code-skill",
+    "codex",
+    "codex-cli"
+   ],
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin"
+  },
+  "mlflow/mlflow": {
+   "stars": 30859,
+   "created": "2018-06-05",
+   "lang": "Python",
+   "topics": [
+    "agentops",
+    "agents",
+    "ai",
+    "ai-governance",
+    "apache-spark",
+    "evaluation",
+    "langchain",
+    "llm-evaluation"
+   ],
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin"
+  },
+  "openai/codex": {
+   "stars": 140598,
+   "created": "2025-04-13",
+   "lang": "Rust",
+   "topics": [],
+   "desc": "Coding agent that runs in your terminal"
+  },
+  "openai/plugins": {
+   "stars": 13557,
+   "created": "2026-03-04",
+   "lang": "JavaScript",
+   "topics": [],
+   "desc": "OpenAI Plugins"
+  },
+  "opendatalab/MinerU": {
+   "stars": 89041,
+   "created": "2024-02-29",
+   "lang": "Python",
+   "topics": [
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "iwork",
+    "layout-analysis",
+    "ocr",
+    "parser"
+   ],
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+  },
+  "p-e-w/heretic": {
+   "stars": 50383,
+   "created": "2025-09-21",
+   "lang": "Python",
+   "topics": [
+    "abliteration",
+    "anti-censorship",
+    "anticensorship",
+    "censorship",
+    "censorship-resistance",
+    "llm",
+    "transformer"
+   ],
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+  },
+  "sergebulaev/linkedin-skills": {
+   "stars": 9408,
+   "created": "2026-04-14",
+   "lang": "Python",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic",
+    "awesome-claude",
+    "claude-code"
+   ],
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your "
+  },
+  "shinyobjectz/raea": {
+   "stars": 7795,
+   "created": "2026-10-18",
+   "lang": "TypeScript",
+   "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu"
+   ],
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
+  },
+  "thesysdev/openui": {
+   "stars": 28460,
+   "created": "2024-12-02",
+   "lang": "TypeScript",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm"
+   ],
+   "desc": "The Open Standard for Generative UI"
+  },
+  "thisnick/agent-wechat": {
+   "stars": 5136,
+   "created": "2026-02-01",
+   "lang": "Rust",
+   "topics": [],
+   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+  },
+  "unslothai/unsloth": {
+   "stars": 85767,
+   "created": "2023-11-29",
+   "lang": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma",
+    "image-generation",
+    "llama"
+   ],
+   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+  },
+  "wondelai/skills": {
+   "stars": 4654,
+   "created": "2026-01-29",
+   "lang": "Shell",
+   "topics": [
+    "agent-plugins",
+    "agent-skills",
+    "ai-skills",
+    "business",
+    "claude-code",
+    "claude-code-marketplace",
+    "claude-code-plugin",
+    "claude-code-skills"
+   ],
+   "desc": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agent"
+  }
+ },
+ "errors": []
+}
